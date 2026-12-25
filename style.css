@@ -106,7 +106,7 @@ a {
 }
 
 .hero {
-    min-height: 720px;
+    min-height: 660px;
     display: flex;
     align-items: center;
     overflow: hidden;
@@ -120,7 +120,7 @@ a {
     grid-template-columns: 1.08fr 0.92fr;
     align-items: center;
     gap: 70px;
-    padding-top: 82px;
+    padding-top: 0;
 }
 
 .eyebrow,
@@ -392,6 +392,17 @@ a {
 .skill-card h3 {
     margin-top: 28px;
     font-size: 17px;
+}
+
+.skill-subheading {
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.skill-subheading + .skill-tags {
+    margin-top: 7px;
 }
 
 .skill-tags {
@@ -688,7 +699,7 @@ footer {
 
     .hero {
         min-height: auto;
-        padding: 120px 0 80px;
+        padding: 104px 0 72px;
     }
 
     .hero-grid {
@@ -760,7 +771,7 @@ footer {
     }
 
     .hero {
-        padding-top: 110px;
+        padding-top: 88px;
     }
 
     .hero h1 {
