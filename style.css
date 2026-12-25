@@ -177,7 +177,7 @@ a {
 
 .hero-actions {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 12px;
     margin-top: 34px;
 }
@@ -299,6 +299,10 @@ a {
     padding: 110px 0;
 }
 
+#projects {
+    padding-bottom: 70px;
+}
+
 .section-heading h2 {
     margin-top: 12px;
     font-family: "Manrope", sans-serif;
@@ -357,7 +361,7 @@ a {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 14px;
     margin-top: 52px;
 }
@@ -661,6 +665,19 @@ a {
     color: var(--accent);
 }
 
+@media (min-width: 901px) and (max-width: 1100px) {
+    .hero-actions {
+        gap: 8px;
+    }
+
+    .hero-actions .button {
+        gap: 6px;
+        padding-inline: 10px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+}
+
 footer {
     border-top: 1px solid var(--border);
 }
@@ -807,6 +824,10 @@ footer {
 
     .section {
         padding: 78px 0;
+    }
+
+    #projects {
+        padding-bottom: 52px;
     }
 
     .section-heading h2 {
