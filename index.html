@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aayushi Hadiya - Computer Science Engineering student and aspiring software developer.">
+    <title>Aayushi Hadiya | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Primary navigation">
+            <a class="logo" href="#home" aria-label="Back to home">Aayushi<span>.</span></a>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links">
+                <li><a class="active" href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-grid container">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span></span> Available for opportunities</p>
+                    <h1>Hi, I'm <strong>Aayushi Hadiya</strong></h1>
+                    <h2>Aspiring Software Developer</h2>
+                    <p class="hero-description">
+                        Computer Science student focused on building practical, user-friendly web applications and learning technology through real projects.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projects">View my work <span aria-hidden="true">↗</span></a>
+                        <a class="button button-secondary" href="resume.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
+                        <a class="button button-secondary" href="#contact">Let's connect</a>
+                    </div>
+                </div>
+
+                <div class="hero-card" aria-label="Profile summary">
+                    <div class="code-window">
+                        <div class="window-bar">
+                            <span></span><span></span><span></span>
+                            <p>profile.js</p>
+                        </div>
+                        <pre><code><span class="code-purple">const</span> <span class="code-blue">aayushi</span> = {
+  role: <span class="code-green">"Developer"</span>,
+  location: <span class="code-green">"India"</span>,
+  passion: <span class="code-green">"Technology"</span>,
+  status: <span class="code-green">"Learning..."</span>
+};</code></pre>
+                    </div>
+                    <div class="floating-tag tag-one">Java</div>
+                    <div class="floating-tag tag-two">Web Dev</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container about-grid">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">01 / ABOUT</p>
+                    <h2>Curious by nature.<br>Developer by choice.</h2>
+                </div>
+                <div class="about-copy reveal">
+                    <p>
+                        I am a final-year B.Tech Computer Science Engineering student at Parul University. I enjoy turning ideas into functional applications and continuously improving my technical knowledge through practical projects.
+                    </p>
+                    <div class="about-stats">
+                        <div><strong>7.8</strong><span>CGPA</span></div>
+                        <div><strong>2+</strong><span>Live projects</span></div>
+                        <div><strong>2027</strong><span>Graduation</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-heading centered reveal">
+                    <p class="section-kicker">02 / EXPERTISE</p>
+                    <h2>Skills & technologies</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">&lt;/&gt;</div>
+                        <h3>Frontend Development</h3>
+                        <div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">{ }</div>
+                        <h3>Programming</h3>
+                        <div class="skill-tags"><span>Java</span><span>Python</span></div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">DB</div>
+                        <h3>Databases</h3>
+                        <div class="skill-tags"><span>MySQL</span><span>MongoDB</span></div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">⌘</div>
+                        <h3>Development Tools</h3>
+                        <div class="skill-tags"><span>VS Code</span><span>Git</span><span>GitHub</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-heading project-heading reveal">
+                    <div>
+                        <p class="section-kicker">03 / PROJECTS</p>
+                        <h2>Selected work</h2>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-art">
+                            <img src="assets/foundit-home.png" alt="FoundIT campus lost-and-found platform landing page">
+                        </div>
+                        <div class="project-content">
+                            <p class="project-type">Campus recovery platform</p>
+                            <h3>FoundIT</h3>
+                            <p>An AI-powered campus lost-and-found ecosystem that helps students securely recover misplaced belongings.</p>
+                            <ul class="project-highlights">
+                                <li>AI-powered matching helps reconnect lost items with their owners.</li>
+                                <li>Ownership verification supports safer item handoffs.</li>
+                                <li>Private communication helps students coordinate recoveries.</li>
+                            </ul>
+                            <div class="project-tech" aria-label="Technology and features">
+                                <span>React</span><span>JavaScript</span><span>Tailwind CSS</span>
+                            </div>
+                            <div class="project-footer">
+                                <a class="project-button project-button-primary" href="https://black-forest-0c46fe800.6.azurestaticapps.net" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a>
+                                <a class="project-button" href="https://github.com/snehp17/FoundIT" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-art project-art-pending" aria-label="Mini ERP screenshot pending">
+                            <p>Product screenshot coming soon</p>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-type">Management system</p>
+                            <h3>Mini ERP / CRM</h3>
+                            <p>A full-stack management app for organizing customers, products, stock and sales orders.</p>
+                            <ul class="project-highlights">
+                                <li>Login and authenticated access to business data.</li>
+                                <li>Product management with stock-in/out and inventory history.</li>
+                                <li>Customer records and order creation in one workflow.</li>
+                            </ul>
+                            <div class="project-tech" aria-label="Technology stack">
+                                <span>React</span><span>TypeScript</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span>
+                            </div>
+                            <div class="project-footer">
+                                <a class="project-button project-button-primary" href="https://mini-erp-crm-ruddy.vercel.app/login" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a>
+                                <a class="project-button" href="https://github.com/ahiraayushi19/mini-erp-crm" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <div class="container education-grid">
+                <div class="section-heading reveal">
+                    <p class="section-kicker">04 / EDUCATION</p>
+                    <h2>My academic journey</h2>
+                </div>
+                <div class="timeline reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-date">2023 — 2027</div>
+                    <div class="timeline-content">
+                        <h3>B.Tech in Computer Science Engineering</h3>
+                        <p>Parul Institute of Engineering & Technology</p>
+                        <p>Parul University</p>
+                        <div class="timeline-meta"><span>CGPA: 7.8 / 10</span><span>Expected 2027</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container contact-grid reveal">
+                <div>
+                    <p class="section-kicker">05 / CONTACT</p>
+                    <h2>Have a project or<br>an opportunity?</h2>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:ahiraayushi19@gmail.com">
+                        <span>Email</span>
+                        <strong>ahiraayushi19@gmail.com</strong>
+                        <b>↗</b>
+                    </a>
+                    <a href="https://www.linkedin.com/in/aayushi-hadiya-a4a6a433b/" target="_blank" rel="noopener noreferrer">
+                        <span>LinkedIn</span>
+                        <strong>Connect with me</strong>
+                        <b>↗</b>
+                    </a>
+                    <a href="https://github.com/ahiraayushi19" target="_blank" rel="noopener noreferrer">
+                        <span>GitHub</span>
+                        <strong>View my repositories</strong>
+                        <b>↗</b>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <a class="logo" href="#home">Aayushi<span>.</span></a>
+            <p>© 2026 Aayushi Hadiya</p>
+            <a href="#home" class="back-to-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
